@@ -45,6 +45,6 @@ Zeus hundió la Atlántida porque sus habitantes descuidaron su paraíso. Para q
 
 ## Relacionados
 
-- Versión en Unity 6: rama `Empren/Tema-10` de `Epic-Repository` (privado).
-- Anterior: `Tema-9-Epic` (privado). Siguiente: [Epic-Tema11](https://github.com/Epic-Wonder-Lab/Epic-Tema11).
+- Versión en Unity 6: rama [`Empren/Tema-10`](https://github.com/Epic-Wonder-Lab/Epic-Repository/tree/Empren/Tema-10) de [Epic-Repository](https://github.com/Epic-Wonder-Lab/Epic-Repository) (privado).
+- Anterior: [Tema-9-Epic](https://github.com/Epic-Wonder-Lab/Tema-9-Epic) (privado). Siguiente: [Epic-Tema11](https://github.com/Epic-Wonder-Lab/Epic-Tema11).
 - Versión anterior, ya reemplazada: [TemaEpic](https://github.com/Epic-Wonder-Lab/TemaEpic).
